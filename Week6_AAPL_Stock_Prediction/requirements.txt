@@ -1,0 +1,11 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+xgboost>=1.7
+fastapi>=0.100
+uvicorn>=0.22
+pydantic>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+jupyter>=1.0
+httpx>=0.24  # Required by FastAPI TestClient in api/test_api.py

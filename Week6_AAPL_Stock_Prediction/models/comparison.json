@@ -1,0 +1,10 @@
+{
+  "baseline_test_mae": 1.4268456375838938,
+  "baseline_test_rmse": 1.9755685614373395,
+  "baseline_test_r2": 0.9580147547113134,
+  "xgboost_test_mae": 1.4294654460961396,
+  "xgboost_test_rmse": 1.975370429636509,
+  "xgboost_test_r2": 0.9580231757757893,
+  "mae_improvement_pct": -0.1836084046682107,
+  "rmse_improvement_pct": 0.010029102745299815
+}

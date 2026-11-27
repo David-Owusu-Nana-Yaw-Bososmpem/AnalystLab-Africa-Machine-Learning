@@ -1,0 +1,43 @@
+{
+  "run_name": "xgboost_aapl_return",
+  "timestamp": "2026-11-26T16:10:43.395335+00:00",
+  "params": {
+    "n_estimators": 200,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.5,
+    "min_child_weight": 5,
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "metrics": {
+    "train_mae": 1.1493542313443923,
+    "train_rmse": 1.6081914457580917,
+    "train_r2": 0.9883244212150395,
+    "val_mae": 0.8507858677812532,
+    "val_rmse": 1.3017734861728185,
+    "val_r2": 0.9925522797761003,
+    "test_mae": 1.4294654460961396,
+    "test_rmse": 1.975370429636509,
+    "test_r2": 0.9580231757757893
+  },
+  "feature_importance": {
+    "ret_1": 0.08734847605228424,
+    "hl_range": 0.10833468288183212,
+    "oc_range": 0.0842607244849205,
+    "vol_z": 0.18631239235401154,
+    "ma5_ratio": 0.20404772460460663,
+    "ma10_ratio": 0.0841720923781395,
+    "ma20_ratio": 0.08836909383535385,
+    "mom_5": 0.09880527853965759,
+    "mom_10": 0.05834951996803284
+  },
+  "train_rows": 690,
+  "val_rows": 148,
+  "test_rows": 149,
+  "target": "next_return (converted to next_close for evaluation)"
+}
