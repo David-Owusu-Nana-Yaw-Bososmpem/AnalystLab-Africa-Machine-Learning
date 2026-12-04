@@ -1,0 +1,9 @@
+
+# Week 7 local environment and generated files
+Week7_ML_Project/.venv/
+Week7_ML_Project/.pytest_cache/
+Week7_ML_Project/.vs/
+Week7_ML_Project/mlruns/
+Week7_ML_Project/mlflow.db
+Week7_ML_Project/__pycache__/
+Week7_ML_Project/**/__pycache__/

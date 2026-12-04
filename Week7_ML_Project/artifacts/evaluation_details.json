@@ -1,0 +1,170 @@
+{
+  "majority_baseline": {
+    "accuracy": 0.6039603960396039,
+    "precision_macro": 0.20132013201320131,
+    "recall_macro": 0.3333333333333333,
+    "f1_macro": 0.25102880658436216,
+    "classification_report": {
+      "Majority remote preference": {
+        "precision": 0.6039603960396039,
+        "recall": 1.0,
+        "f1-score": 0.7530864197530864,
+        "support": 183.0
+      },
+      "No remote preference": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 22.0
+      },
+      "Some remote preference": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 98.0
+      },
+      "accuracy": 0.6039603960396039,
+      "macro avg": {
+        "precision": 0.20132013201320131,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.25102880658436216,
+        "support": 303.0
+      },
+      "weighted avg": {
+        "precision": 0.3647681599843153,
+        "recall": 0.6039603960396039,
+        "f1-score": 0.4548343723261215,
+        "support": 303.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        22
+      ],
+      [
+        0,
+        0,
+        98
+      ],
+      [
+        0,
+        0,
+        183
+      ]
+    ]
+  },
+  "logistic_regression": {
+    "accuracy": 0.7062706270627063,
+    "precision_macro": 0.6206329972990869,
+    "recall_macro": 0.6892815745274762,
+    "f1_macro": 0.6434443596914993,
+    "classification_report": {
+      "Majority remote preference": {
+        "precision": 0.8553459119496856,
+        "recall": 0.7431693989071039,
+        "f1-score": 0.7953216374269005,
+        "support": 183.0
+      },
+      "No remote preference": {
+        "precision": 0.42857142857142855,
+        "recall": 0.6818181818181818,
+        "f1-score": 0.5263157894736842,
+        "support": 22.0
+      },
+      "Some remote preference": {
+        "precision": 0.5779816513761468,
+        "recall": 0.6428571428571429,
+        "f1-score": 0.6086956521739131,
+        "support": 98.0
+      },
+      "accuracy": 0.7062706270627063,
+      "macro avg": {
+        "precision": 0.6206329972990869,
+        "recall": 0.6892815745274762,
+        "f1-score": 0.6434443596914993,
+        "support": 303.0
+      },
+      "weighted avg": {
+        "precision": 0.7346504130370504,
+        "recall": 0.7062706270627063,
+        "f1-score": 0.7154289799689351,
+        "support": 303.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        15,
+        6,
+        1
+      ],
+      [
+        13,
+        63,
+        22
+      ],
+      [
+        7,
+        40,
+        136
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 0.7293729372937293,
+    "precision_macro": 0.6830539249387417,
+    "recall_macro": 0.6776429399380218,
+    "f1_macro": 0.679864982743581,
+    "classification_report": {
+      "Majority remote preference": {
+        "precision": 0.7905759162303665,
+        "recall": 0.825136612021858,
+        "f1-score": 0.8074866310160428,
+        "support": 183.0
+      },
+      "No remote preference": {
+        "precision": 0.6363636363636364,
+        "recall": 0.6363636363636364,
+        "f1-score": 0.6363636363636364,
+        "support": 22.0
+      },
+      "Some remote preference": {
+        "precision": 0.6222222222222222,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5957446808510638,
+        "support": 98.0
+      },
+      "accuracy": 0.7293729372937293,
+      "macro avg": {
+        "precision": 0.6830539249387417,
+        "recall": 0.6776429399380218,
+        "f1-score": 0.679864982743581,
+        "support": 303.0
+      },
+      "weighted avg": {
+        "precision": 0.7249279552737123,
+        "recall": 0.7293729372937293,
+        "f1-score": 0.7265776640242247,
+        "support": 303.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        14,
+        5,
+        3
+      ],
+      [
+        5,
+        56,
+        37
+      ],
+      [
+        3,
+        29,
+        151
+      ]
+    ]
+  }
+}

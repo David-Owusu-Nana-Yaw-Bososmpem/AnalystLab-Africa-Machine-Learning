@@ -1,0 +1,25 @@
+{
+  "2020": {
+    "rows": 1507,
+    "columns": 73,
+    "duplicate_response_ids": 0,
+    "missing_cells": 1958,
+    "missing_rate": 0.017798220177982202
+  },
+  "2021": {
+    "rows": 1512,
+    "columns": 109,
+    "duplicate_response_ids": 0,
+    "missing_cells": 30191,
+    "missing_rate": 0.18318892286782193
+  },
+  "target": {
+    "column": "Imagine that COVID-19 is cured or eradicated.   Going forward, how much of your work time would you prefer to work remotely?  If you work a 5 day week, each day of remote working equals 20% of your time.  ",
+    "missing": 0,
+    "class_counts": {
+      "Majority remote preference": 914,
+      "Some remote preference": 488,
+      "No remote preference": 110
+    }
+  }
+}
